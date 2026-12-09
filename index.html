@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rise Strong · Coming soon</title>
+  <meta name="description" content="Rise Strong with Gemma — one-to-one personal training, planned around how you move and where you want to get to. Coming soon.">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph (link previews when the URL is shared) -->
+  <meta property="og:title" content="Rise Strong · Coming soon">
+  <meta property="og:description" content="One-to-one personal training, planned around how you move and where you want to get to. Coming soon.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --ocean-navy: #0A1D25;
+      --vitality-teal: #1D4E5B;
+      --slate-blue: #517482;
+      --clay-accent: #D19C74;
+      --line: #DFE5E8;
+      --surface: #FFFFFF;
+      --font-sans: "Manrope", "Helvetica Neue", Arial, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body { height: 100%; }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background: var(--surface);
+      color: var(--ocean-navy);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      padding: 28px 24px 32px;
+      max-width: 1440px;
+      margin: 0 auto;
+    }
+
+    .caps {
+      font-size: 10px;
+      line-height: 14px;
+      color: var(--slate-blue);
+      text-transform: uppercase;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .eyebrow {
+      font-weight: 700;
+      letter-spacing: 0.2em;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      height: 22px;
+      padding: 0 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      font-weight: 600;
+    }
+
+    main {
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 48px 0;
+    }
+
+    .logo {
+      display: block;
+      width: 290px;
+      max-width: 100%;
+      height: auto;
+    }
+
+    h1 {
+      /* Visually hidden: the logo carries the brand name visually */
+      position: absolute;
+      width: 1px; height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
+
+    .rule {
+      width: 40px;
+      height: 1px;
+      background: var(--clay-accent);
+      margin-top: 36px;
+    }
+
+    .lede {
+      margin: 24px 0 0;
+      max-width: 300px;
+      font-size: 15px;
+      line-height: 24px;
+      font-weight: 400;
+      color: var(--slate-blue);
+    }
+
+    footer {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 600;
+    }
+
+    footer .line {
+      flex-grow: 1;
+      height: 1px;
+      background: var(--line);
+    }
+
+    /* Desktop layout (matches the 1440 × 900 design board) */
+    @media (min-width: 768px) {
+      .page { padding: 40px 80px; }
+      .logo { width: 460px; }
+      .rule { width: 48px; margin-top: 48px; }
+      .lede { margin-top: 32px; max-width: 480px; font-size: 18px; line-height: 28px; }
+      footer { gap: 16px; }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      main > * { animation: rise 0.9s cubic-bezier(.2,.7,.2,1) both; }
+      main > .rule { animation-delay: 0.15s; }
+      main > .lede { animation-delay: 0.3s; }
+      @keyframes rise {
+        from { opacity: 0; transform: translateY(8px); }
+        to   { opacity: 1; transform: none; }
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <span class="caps eyebrow">Personal Training</span>
+      <span class="caps pill">Coming Soon</span>
+    </header>
+
+    <main>
+      <h1>Rise Strong with Gemma</h1>
+      <img class="logo" src="assets/logo.svg" alt="Rise Strong with Gemma" width="302" height="206">
+      <div class="rule" aria-hidden="true"></div>
+      <p class="lede">One-to-one personal training, planned around how you move and where you want to get to. Coming soon.</p>
+    </main>
+
+    <footer class="caps">
+      <span>Established 2027</span>
+      <div class="line" aria-hidden="true"></div>
+      <span>Personal Wellness</span>
+    </footer>
+  </div>
+</body>
+</html>
